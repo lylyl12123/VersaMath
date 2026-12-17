@@ -105,7 +105,7 @@ python run.py benchmark --all-models
 
 部分题面和参考解包含关联图片，供读者辅助理解。题目设计为仅凭文字描述即可求解。论文报告的所有实验均采用纯文本输入，未向被评测模型提供图片。
 
-[图片目录](data/data_fig/) 含 105 张 PNG。标签 `图1-6-6` 对应 [figure1-6-6.png](data/data_fig/figure1-6-6.png)。本版修复了 29 道题、37 条参考解中的 54 处 LaTeX 命令。题目 ID、题面、标准答案和解法顺序均保持不变。
+[图片目录](data/data_fig/) 含 105 张 PNG。标签 `图1-6-6` 对应 [figure1-6-6.png](data/data_fig/figure1-6-6.png)。
 
 数据文件 SHA-256 为 `82472ad0fecfeaf0730fe13977d12fc0dcbae6293c40af032553098cce8702b4`。
 

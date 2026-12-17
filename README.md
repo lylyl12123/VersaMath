@@ -89,7 +89,7 @@ For each correct response, let `p` be its distribution over the `m` reference st
 
 Some problems and reference solutions include associated figures, which are provided as supplementary resources for human readers. The problems are designed to be solvable from their textual descriptions alone. All experiments reported in our paper use text-only inputs, without providing images to the evaluated models.
 
-The [figure directory](data/data_fig/) contains 105 PNGs. The label `图1-6-6` refers to [figure1-6-6.png](data/data_fig/figure1-6-6.png). This edition restores 54 LaTeX commands in 37 reference solutions across 29 problems. Problem IDs, questions, standard answers and reference order are unchanged.
+The [figure directory](data/data_fig/) contains 105 PNGs. The label `图1-6-6` refers to [figure1-6-6.png](data/data_fig/figure1-6-6.png).
 
 ## Outputs and repeatability
 
