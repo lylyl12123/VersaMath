@@ -1,0 +1,15 @@
+请解答下面这道判断题。
+
+要求：
+1. 先给出简洁清晰的解题过程，过程部分必须以【Solution】为标题。
+2. 最后一行必须严格按照如下格式输出最终答案：
+FinalAnswer: \boxed{{true}}
+或
+FinalAnswer: \boxed{{false}}
+3. “FinalAnswer”这一行只能出现一次，并且必须放在整段回复的最后。
+4. 除最后一行外，不要在正文中再次使用“FinalAnswer:”或\boxed{{}}。
+5. \boxed{{...}} 中只能写小写英文 true 或 false。
+6. 不要在 \boxed{{...}} 中写“成立”“不成立”“正确”“错误”或其他任何文字。
+
+题目：
+{question}
